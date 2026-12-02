@@ -64,7 +64,7 @@ outputs:
 
 runs:
   using: "docker"
-  image: "docker://quay.io/konflux-ci/deptriage@sha256:487744e1e541ac21d3c3c9b10738a407d3f0039cf9c2f6e4f18800a02276c907"
+  image: "docker://quay.io/konflux-ci/deptriage@sha256:35f1c58ca8ec6b1a9970c63b0e76134623d8bfff0b3fd8a02c55569a6647a743"
   args:
     - ${{ inputs.command }}
   env:
