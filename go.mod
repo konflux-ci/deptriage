@@ -3,9 +3,9 @@ module github.com/konflux-ci/deptriage
 go 1.26.0
 
 require (
-	github.com/google/go-github/v86 v86.0.0
+	github.com/google/go-github/v94 v94.0.0
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/oauth2 v0.37.0
+	golang.org/x/oauth2 v0.38.0
 )
 
 require (
